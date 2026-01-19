@@ -1,0 +1,5 @@
+Чтобы пушить файлы с pytest в git
+git push -u origin main
+
+
+git branch -M main # созадть ветку в  гите#
