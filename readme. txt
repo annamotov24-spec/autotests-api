@@ -10,3 +10,11 @@ git push
 
 
 запуск локального сервера
+uvicorn main:app --reload
+
+
+
+
+В Python файл можно открыть в бинарном режиме с помощью open('file.png', 'rb'),
+где r — режим чтения (read),
+b — бинарный режим (binary).
